@@ -92,7 +92,8 @@ The models live in **bauer**. The analyses were run with the immutable tag
 - The repo is kept **lean**: only the figure pipeline (`fit_ddm`,
   `collect_overview`, `plot_overview`, `figstyle`), the recovery harness
   (`recover_bootstrap`, `aggregate_recovery`, `run_recover`), and the trace
-  diagnostics (`summarize_traces`, `group_contrasts`, `chain_diag`, `ridge_diag`).
+  diagnostics (`summarize_traces`, `group_contrasts`, `chain_diag`, `ridge_diag`),
+  plus `miss_rates` (the reported missed-trial group test).
   Don't reintroduce one-off make_*/plot_* scripts; they live in git history.
 
 ## Git

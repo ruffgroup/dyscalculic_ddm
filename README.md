@@ -101,6 +101,7 @@ group_contrasts.py
 chain_diag.py
 ridge_diag.py
 figstyle.py           shared plotting style (imported by the plotters).
+miss_rates.py         group comparison of missed trials (MODELS.md §4).   [local]
 notes/                CONCLUSIONS, MODELS, the brief, and the two key figures.
 data/        (gitignored) input behavioural CSV — see "Get the data".
 results/     (gitignored) 41 GB of posterior traces — see "Get the traces".

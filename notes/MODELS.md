@@ -114,7 +114,7 @@ they're simply absent: `numrisk/behavior_magjudge/utils.py::get_data()`
 computes `rt = onset(choice) − onset(stimulus 2)`, which is `NaN` when no
 key was pressed, and an unqualified `df.dropna()` there (commented only as
 "removes subs without group assignment") silently drops those rows too. Of
-the full 3-run design (66 participants × 180 trials = 11,880), **212 trials
+the full design (66 participants × 6 runs × 30 trials = 11,880), **212 trials
 (1.8%) have no logged response** and are already gone before this project's
 CSV exists (per-subject counts run 149–180; no subject near a round
 fraction like ~120, so this reads as scattered single-trial omissions, not
@@ -124,6 +124,15 @@ separate mechanism — it reweights trials that *do* have a recorded
 `(rt, choice)` (occasional fast guesses/lapses); it cannot and does not
 touch these 212 trials, since there's no `rt` for either likelihood term to
 evaluate.
+
+**Miss rates by group** (`miss_rates.py`). Controls missed 80 trials (mean
+1.35% per participant, SD 2.12; median 1 of 180), dyscalculics 132 (2.22%,
+SD 3.45; median 2). Not significant: two-sided Mann–Whitney U = 410,
+p = 0.079, rank-biserial r = 0.25 (primary; per-participant counts are far
+from normal). Checks agree: Welch t = −1.24, p = 0.22; permutation test on
+the difference in mean rate, p = 0.23; negative-binomial rate ratio 1.65
+[95% CI 0.84, 3.24], p = 0.15. So dropping the missed trials does not
+remove a meaningfully different share of trials per group.
 
 ## 5. The 10 pages of `overview_verdict.pdf`
 
